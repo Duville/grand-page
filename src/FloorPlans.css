@@ -1,0 +1,120 @@
+.floor-plans {
+  padding: 80px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.floor-plans h2 {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 300;
+}
+
+.floor-plans .subtitle {
+  font-size: 1.1rem;
+  color: #e44d26;
+  margin-bottom: 50px;
+  font-weight: 400;
+}
+
+.plans-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  margin-top: 40px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 0 60px;
+}
+
+.plan-item {
+  background-color: #fff;
+  border-radius: 5px;
+  overflow: hidden;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  text-align: left;
+}
+
+.plan-item:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.plan-item img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  transition: transform 0.3s ease;
+}
+
+.plan-item:hover img {
+  transform: scale(1.05);
+}
+
+.plan-info {
+  padding: 20px;
+}
+
+.plan-info h3 {
+  font-size: 1.5rem;
+  margin: 0 0 8px 0;
+  color: #333;
+  font-weight: 400;
+}
+
+.plan-info p {
+  color: #666;
+  margin: 0 0 15px 0;
+  font-size: 0.95rem;
+  font-weight: 400;
+}
+
+.explore-link {
+  display: inline-block;
+  background-color: #e44d26;
+  color: #fff;
+  text-decoration: none;
+  padding: 8px 18px;
+  border-radius: 3px;
+  font-weight: 400;
+  font-size: 0.9rem;
+  transition: all 0.3s ease;
+}
+
+.explore-link:hover {
+  background-color: #c0392b;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 5px rgba(228, 77, 38, 0.3);
+}
+
+@media (max-width: 768px) {
+  .floor-plans {
+    padding: 60px 0;
+  }
+  
+  .floor-plans h2 {
+    font-size: 2.5rem;
+  }
+  
+  .plans-grid {
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+  }
+}
+
+@media (max-width: 480px) {
+  .floor-plans h2 {
+    font-size: 2rem;
+  }
+  
+  .plans-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .plan-info {
+    padding: 20px;
+  }
+}

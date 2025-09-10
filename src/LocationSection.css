@@ -1,0 +1,155 @@
+.location-section {
+  padding: 80px 0;
+  background-color: #fff;
+}
+
+.location-header h2 {
+  font-size: 3rem;
+  margin-bottom: 30px;
+  color: #333;
+  font-weight: 300;
+  text-align: left;
+  padding: 0 60px;
+}
+
+.location-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  align-items: start;
+  padding: 0 60px;
+  margin-bottom: 60px;
+}
+
+.location-text p {
+  font-size: 1.1rem;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 25px;
+  font-weight: 300;
+}
+
+.view-map-link {
+  color: #e44d26;
+  text-decoration: none;
+  font-weight: 400;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.view-map-link:hover {
+  color: #c0392b;
+}
+
+.map-container {
+  position: relative;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.map-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.schools-overlay {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: rgba(255, 255, 255, 0.95);
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  backdrop-filter: blur(10px);
+}
+
+.schools-overlay h3 {
+  font-size: 1.2rem;
+  margin-bottom: 15px;
+  color: #333;
+  font-weight: 400;
+}
+
+.school-logos {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.school-logos img {
+  height: 30px;
+  width: auto;
+  filter: grayscale(100%);
+  opacity: 0.7;
+  transition: all 0.3s ease;
+}
+
+.school-logos img:hover {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.master-plan {
+  padding: 0 60px;
+}
+
+.master-plan h3 {
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  color: #333;
+  font-weight: 400;
+  text-align: left;
+}
+
+.master-plan img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+@media (max-width: 768px) {
+  .location-section {
+    padding: 60px 0;
+  }
+  
+  .location-header h2 {
+    font-size: 2.5rem;
+    padding: 0 20px;
+  }
+  
+  .location-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+    padding: 0 20px;
+  }
+  
+  .master-plan {
+    padding: 0 20px;
+  }
+  
+  .schools-overlay {
+    position: static;
+    margin-top: 20px;
+  }
+}
+
+@media (max-width: 480px) {
+  .location-header h2 {
+    font-size: 2rem;
+  }
+  
+  .location-text p {
+    font-size: 1rem;
+  }
+  
+  .school-logos {
+    gap: 10px;
+  }
+  
+  .school-logos img {
+    height: 25px;
+  }
+}
