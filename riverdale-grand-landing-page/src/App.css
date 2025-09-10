@@ -1,0 +1,606 @@
+
+/* General Body and Container Styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: #f8f8f8;
+  color: #333;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Header Styles */
+.header {
+  background-color: #fff;
+  padding: 15px 0;
+  border-bottom: 1px solid #eee;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+}
+
+.header .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.header .logo img {
+  height: 40px;
+}
+
+.header .nav ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+}
+
+.header .nav li {
+  margin-right: 20px;
+}
+
+.header .nav a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+}
+
+.header .quick-connect {
+  background-color: #e44d26;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Hero Section Styles */
+.hero-section {
+  position: relative;
+  height: 80vh;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  text-align: center;
+  margin-top: 70px; /* Adjust for fixed header */
+}
+
+.video-background {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+}
+
+.video-background iframe {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.hero-content {
+  position: relative;
+  z-index: 1;
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+}
+
+.hero-content h1 {
+  font-size: 3em;
+  margin-bottom: 20px;
+}
+
+.hero-content p {
+  font-size: 1.2em;
+  line-height: 1.6;
+}
+
+/* Lifestyle Section Styles */
+.lifestyle-section {
+  padding: 60px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.lifestyle-section h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.lifestyle-section .gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.lifestyle-section .gallery-item {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.lifestyle-section .gallery-item img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+}
+
+.lifestyle-section .gallery-item p,
+.lifestyle-section .gallery-item h3 {
+  padding: 15px;
+  margin: 0;
+  font-weight: bold;
+}
+
+.lifestyle-section .download-brochure {
+  background-color: #e44d26;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100%;
+  font-size: 1.5em;
+}
+
+/* Explore Riverdale Grand Section Styles */
+.explore-riverdale-grand {
+  padding: 60px 0;
+  background-color: #f8f8f8;
+}
+
+.explore-riverdale-grand h2 {
+  text-align: center;
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.explore-riverdale-grand .content {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+}
+
+.explore-riverdale-grand .image-gallery {
+  flex: 1;
+}
+
+.explore-riverdale-grand .image-gallery img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.explore-riverdale-grand .features {
+  flex: 1;
+  background-color: #333;
+  color: #fff;
+  padding: 30px;
+  border-radius: 10px;
+}
+
+.explore-riverdale-grand .features h3 {
+  font-size: 2em;
+  margin-bottom: 20px;
+}
+
+.explore-riverdale-grand .features ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.explore-riverdale-grand .features li {
+  margin-bottom: 10px;
+  padding-left: 20px;
+  position: relative;
+}
+
+.explore-riverdale-grand .features li::before {
+  content: '\2713'; /* Checkmark icon */
+  position: absolute;
+  left: 0;
+  color: #e44d26;
+}
+
+.explore-riverdale-grand .view-gallery-button {
+  background-color: #e44d26;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  margin-top: 20px;
+}
+
+/* Floor Plans Section Styles */
+.floor-plans {
+  padding: 60px 0;
+  text-align: center;
+  background-color: #fff;
+}
+
+.floor-plans h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.floor-plans .subtitle {
+  font-size: 1.2em;
+  color: #666;
+  margin-bottom: 40px;
+}
+
+.floor-plans .plans-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 30px;
+}
+
+.floor-plans .plan-item {
+  background-color: #f9f9f9;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  text-align: left;
+  padding-bottom: 20px;
+}
+
+.floor-plans .plan-item img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+.floor-plans .plan-item h3 {
+  font-size: 1.8em;
+  margin: 0 15px 5px 15px;
+}
+
+.floor-plans .plan-item p {
+  color: #666;
+  margin: 0 15px 15px 15px;
+}
+
+.floor-plans .explore-link {
+  display: inline-block;
+  background-color: #e44d26;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  margin-left: 15px;
+}
+
+/* EMI Calculator Section Styles */
+.emi-calculator {
+  padding: 60px 0;
+  background-color: #f0f0f0;
+  text-align: center;
+}
+
+.emi-calculator h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.emi-calculator .calculator-card {
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  padding: 30px;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.emi-calculator .input-group {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.emi-calculator .input-group label {
+  display: block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.emi-calculator .input-group input[type="range"] {
+  width: 100%;
+  -webkit-appearance: none;
+  height: 8px;
+  background: #ddd;
+  border-radius: 5px;
+  outline: none;
+}
+
+.emi-calculator .input-group input[type="range"]::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 20px;
+  height: 20px;
+  background: #e44d26;
+  border-radius: 50%;
+  cursor: pointer;
+}
+
+.emi-calculator .results {
+  display: flex;
+  justify-content: space-around;
+  margin-top: 30px;
+  border-top: 1px solid #eee;
+  padding-top: 20px;
+}
+
+.emi-calculator .results div {
+  text-align: center;
+}
+
+.emi-calculator .results p {
+  margin: 0;
+  color: #666;
+}
+
+.emi-calculator .results h3 {
+  margin: 5px 0 0 0;
+  font-size: 1.8em;
+  color: #e44d26;
+}
+
+/* Location Section Styles */
+.location-section {
+  padding: 60px 0;
+  background-color: #fff;
+  text-align: center;
+}
+
+.location-section h2 {
+  font-size: 2.5em;
+  margin-bottom: 20px;
+}
+
+.location-section p {
+  font-size: 1.1em;
+  color: #555;
+  margin-bottom: 30px;
+  max-width: 800px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.location-section .view-map-link {
+  display: inline-block;
+  background-color: #e44d26;
+  color: #fff;
+  text-decoration: none;
+  padding: 10px 25px;
+  border-radius: 5px;
+  margin-bottom: 40px;
+}
+
+.location-section .map-and-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  align-items: flex-start;
+}
+
+.location-section .kharadi-map {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.location-section .master-plan {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+}
+
+.location-section .master-plan img {
+  width: 100%;
+  max-width: 400px;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 15px;
+}
+
+.location-section .master-plan h3 {
+  font-size: 1.5em;
+  color: #333;
+}
+
+.location-section .schools-and-logos {
+  flex: 1;
+  min-width: 300px;
+  text-align: center;
+  background-color: #f9f9f9;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.location-section .schools-and-logos h4 {
+  font-size: 1.3em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.location-section .school-logos {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.location-section .school-logos img {
+  height: 50px;
+  object-fit: contain;
+}
+
+/* FAQs Section Styles */
+.faqs-section {
+  padding: 60px 0;
+  background-color: #f8f8f8;
+  text-align: center;
+}
+
+.faqs-section h2 {
+  font-size: 2.5em;
+  margin-bottom: 40px;
+}
+
+.faqs-section .faq-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  text-align: left;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.faqs-section .faq-item {
+  background-color: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+}
+
+.faqs-section .faq-item h3 {
+  font-size: 1.3em;
+  margin-top: 0;
+  color: #e44d26;
+}
+
+.faqs-section .faq-item p {
+  font-size: 1em;
+  line-height: 1.6;
+  color: #555;
+}
+
+.faqs-section .enquire-now-link {
+  display: inline-block;
+  background-color: #e44d26;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 30px;
+  border-radius: 5px;
+  margin-top: 40px;
+  font-size: 1.1em;
+}
+
+/* Footer Styles */
+.footer {
+  background-color: #333;
+  color: #fff;
+  padding-top: 50px;
+}
+
+.footer .newsletter-signup {
+  background-color: #e44d26;
+  padding: 30px 0;
+  text-align: center;
+}
+
+.footer .newsletter-signup .container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.footer .newsletter-signup h2 {
+  font-size: 2em;
+  margin: 0;
+}
+
+.footer .newsletter-signup .newsletter-links {
+  display: flex;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer .newsletter-signup .newsletter-links a {
+  color: #fff;
+  text-decoration: none;
+  border: 1px solid #fff;
+  padding: 8px 15px;
+  border-radius: 5px;
+}
+
+.footer .newsletter-signup .qr-code img {
+  height: 80px;
+  background-color: #fff;
+  padding: 5px;
+  border-radius: 5px;
+}
+
+.footer .sitemap {
+  padding: 40px 0;
+  border-top: 1px solid #444;
+}
+
+.footer .sitemap .container {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.footer .sitemap-column {
+  flex: 1;
+  min-width: 180px;
+  margin-bottom: 20px;
+}
+
+.footer .sitemap-column h3 {
+  font-size: 1.2em;
+  margin-bottom: 15px;
+  color: #e44d26;
+}
+
+.footer .sitemap-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer .sitemap-column li {
+  margin-bottom: 8px;
+}
+
+.footer .sitemap-column a {
+  color: #ccc;
+  text-decoration: none;
+}
+
+.footer .footer-logo {
+  text-align: center;
+  padding: 20px 0;
+  border-top: 1px solid #444;
+  margin-top: 30px;
+}
+
+.footer .footer-logo img {
+  height: 50px;
+  filter: brightness(0) invert(1);
+}
